@@ -1,5 +1,5 @@
 # AI PRACTICAL 
-This project is created to learn Artificial Intelligence step by step Uusing Python.
+This project is created to learn Artificial Intelligence step by step using Python.
 
 ## Technologies
 - Python
